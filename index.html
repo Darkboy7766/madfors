@@ -39,4 +39,5 @@
 function set(x){document.documentElement.lang=x;document.querySelectorAll("[data-l]").forEach(function(e){if(e.tagName!=="BUTTON")e.hidden=e.dataset.l!==x});document.querySelectorAll(".lang button").forEach(function(b){b.classList.toggle("on",b.dataset.l===x)});try{localStorage.setItem("l",x)}catch(e){}}
 document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){set(b.dataset.l)}});set(l)})();
 </script>
+<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "e40b5ac699ef41de958543eb01663565"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>
